@@ -9,6 +9,14 @@
 
 ## Installation
 
+- Type `npm install` to make sure that all node packages installed that app requires. 
+
+### For IOS
+
+1. Go to ios folder with `cd ios`
+2. Install the pod files with `pod install`
+3. Go back the main folder `cd..` and run `npm run ios`
+
 ## Features
 
 - _Here are some other features that the app has_ 📱
