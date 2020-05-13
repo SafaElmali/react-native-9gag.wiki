@@ -11,7 +11,9 @@
 
 ## Features
 
-_Here are some other features that the app has_
+- _Here are some other features that the app has_ 📱
+
+<div align="center">
 
 ### Saving Media
 
@@ -24,3 +26,5 @@ _Here are some other features that the app has_
 ### Following And Categories
 
 <img src="https://github.com/SafaElmali/react-native-9gag/blob/master/demo/following-categories.gif" height=400>
+
+</div>
