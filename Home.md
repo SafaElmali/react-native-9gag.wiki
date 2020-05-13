@@ -19,7 +19,7 @@
 
 ### API KEY
 
-1. - You should have an <a href="https://developers.giphy.com/dashboard/">Giphy Developer API Key</a> to make the requests.
+1. You should have an <a href="https://developers.giphy.com/dashboard/">Giphy Developer API Key</a> to make the requests.
 2. After you getting your API Key, create a `.env` file and add this line:
 
   `API_KEY=<your_api_key>`
