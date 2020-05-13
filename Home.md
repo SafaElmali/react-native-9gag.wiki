@@ -17,6 +17,15 @@
 2. Install the pod files with `pod install`
 3. Go back the main folder `cd..` and run `npm run ios`
 
+### API KEY
+
+1. - You should have an <a href="https://developers.giphy.com/dashboard/">Giphy Developer API Key</a> to make the requests.
+2. After you getting your API Key, create a `.env` file and add this line:
+
+  `API_KEY=<your_api_key>`
+
+3. Then restart the app and it will work! 🎉 (Hopefully)
+
 ## Features
 
 - _Here are some other features that the app has_ 📱
